@@ -584,6 +584,7 @@ function usoa_init(wid)
     let pc = wid.get("pc")
     pc.setAt("jmp-power", 10)
     wid.setAt("can_upshoot", 1)
+    wid.setAt("pc-punch-flag", 1)
 
     // end debug val
 
